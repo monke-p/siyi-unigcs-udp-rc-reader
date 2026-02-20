@@ -84,6 +84,14 @@ Channel indexing is 0-based, consistent with UniGCS internal channel IDs.
 - Tested on Linux. Behavior on Windows may vary depending on firewall or network configuration.
 
 ---
+## References
+
+Protocol behavior based on publicly available SIYI documentation:
+
+- UniRC 7 Series Handheld Ground Station User Manual v1.1  
+  https://siyi.biz/siyi_file/UniRC%207/UniRC%207%20Series%20Handheld%20Ground%20Station%20User%20Manual%20v1.1.pdf
+
+This project implements the Remote Control SDK channel data message (CMD 0x42) as described in the manual.
 
 ## License
 
